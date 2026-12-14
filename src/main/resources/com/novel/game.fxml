@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.shape.Rectangle?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.novel.controller.GameController"
+            prefWidth="900" prefHeight="600"
+            styleClass="game-root">
+
+    <!-- Слой 1: Фон комнаты (картинка) -->
+    <ImageView fx:id="roomImageView"
+               fitWidth="900" fitHeight="600"
+               preserveRatio="false"
+               AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+               AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0"/>
+
+    <!-- Слой 2: Прозрачный слой для кликабельных предметов -->
+    <Pane fx:id="itemLayer"
+          AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+          AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0"/>
+
+    <!-- Слой 3: Инвентарь (слева, столбик) -->
+    <VBox fx:id="inventoryBox"
+          spacing="10"
+          prefWidth="100"
+          AnchorPane.leftAnchor="15" AnchorPane.topAnchor="15"
+          styleClass="inventory-panel"/>
+
+    <!-- Слой 4: Окно мыслей (внизу по центру) -->
+    <Label fx:id="textArea"
+           wrapText="true"
+           alignment="TOP_LEFT"
+           prefHeight="90" maxHeight="90"
+           AnchorPane.bottomAnchor="15"
+           AnchorPane.leftAnchor="130"
+           AnchorPane.rightAnchor="130"
+           styleClass="text-window"/>
+
+    <!-- Слой 5: Кнопки навигации -->
+    <Button fx:id="btnLeft" text="◀ Влево"
+            onAction="#onLeft"
+            AnchorPane.bottomAnchor="25" AnchorPane.leftAnchor="15"
+            styleClass="nav-button"/>
+
+    <Button fx:id="btnRight" text="Вправо ▶"
+            onAction="#onRight"
+            AnchorPane.bottomAnchor="25" AnchorPane.rightAnchor="15"
+            styleClass="nav-button"/>
+
+    <Button fx:id="btnForward" text="Вперёд ▲"
+            onAction="#onForward"
+            AnchorPane.bottomAnchor="115" AnchorPane.rightAnchor="15"
+            styleClass="nav-button"/>
+
+    <!-- Слой 6: Кнопка меню (справа сверху) -->
+    <Button fx:id="btnMenu" text="⚙"
+            onAction="#onOpenMenu"
+            AnchorPane.topAnchor="15" AnchorPane.rightAnchor="15"
+            styleClass="menu-settings-button"/>
+
+    <!-- Слой 7: Меню паузы (скрыто по умолчанию) -->
+    <StackPane fx:id="pauseMenu" visible="false"
+               AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+               AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0"
+               style="-fx-background-color: rgba(0,0,0,0.75);">
+
+        <VBox alignment="CENTER" spacing="20" maxWidth="300" styleClass="menu-box">
+            <Label text="ПАУЗА" styleClass="title-label"/>
+
+            <Button text="Продолжить"      onAction="#onResume"          maxWidth="Infinity" styleClass="menu-button"/>
+            <Button text="Настройки"       onAction="#onOpenSettings"    maxWidth="Infinity" styleClass="menu-button"/>
+            <Button text="Выйти в главное меню" onAction="#onExitToMenu"  maxWidth="Infinity" styleClass="menu-button"/>
+        </VBox>
+
+    </StackPane>
+
+</AnchorPane>

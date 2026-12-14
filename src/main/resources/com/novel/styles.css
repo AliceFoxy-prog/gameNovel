@@ -1,0 +1,96 @@
+/* Черно-желтая тема */
+.main-menu-root, .settings-root {
+    -fx-background-color: linear-gradient(to bottom, #1a1a1a, #000000);
+}
+
+/* Заголовок */
+.title-label {
+    -fx-text-fill: #ffcc00;
+    -fx-font-size: 64px;
+    -fx-font-weight: bold;
+}
+
+/* Кнопки меню */
+.menu-button {
+    -fx-background-color: #333333;
+    -fx-text-fill: #ffcc00;
+    -fx-font-size: 24px;
+    -fx-padding: 15 30 15 30;
+    -fx-background-radius: 10;
+    -fx-border-color: #ffcc00;
+    -fx-border-radius: 10;
+    -fx-border-width: 2;
+    -fx-cursor: hand;
+}
+
+.menu-button:hover {
+    -fx-background-color: #ffcc00;
+    -fx-text-fill: #000000;
+}
+
+/* Панель меню */
+.menu-box {
+    -fx-background-color: rgba(0, 0, 0, 0.6);
+    -fx-padding: 40;
+    -fx-background-radius: 20;
+}
+/* --- Стили для экрана игры (черно-желтая тема) --- */
+.game-root {
+    -fx-background-color: #1a1a1a;
+}
+
+.inventory-panel {
+    -fx-background-color: rgba(20, 20, 20, 0.85);
+    -fx-border-color: #ffcc00;
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 10;
+}
+
+.text-window {
+    -fx-background-color: rgba(0, 0, 0, 0.8);
+    -fx-text-fill: #ffcc00;
+    -fx-font-size: 15px;
+    -fx-border-color: #ffcc00;
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 10;
+}
+
+.text-window .content {
+    -fx-background-color: transparent;
+}
+
+.nav-button {
+    -fx-background-color: #333333;
+    -fx-text-fill: #ffcc00;
+    -fx-font-size: 14px;
+    -fx-border-color: #ffcc00;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 8 15;
+    -fx-cursor: hand;
+}
+
+.nav-button:hover {
+    -fx-background-color: #ffcc00;
+    -fx-text-fill: #000000;
+}
+
+.menu-settings-button {
+    -fx-background-color: #333333;
+    -fx-text-fill: #ffcc00;
+    -fx-font-size: 18px;
+    -fx-border-color: #ffcc00;
+    -fx-border-radius: 50;
+    -fx-background-radius: 50;
+    -fx-padding: 5 12;
+    -fx-cursor: hand;
+}
+
+.menu-settings-button:hover {
+    -fx-background-color: #ffcc00;
+    -fx-text-fill: #000000;
+}
